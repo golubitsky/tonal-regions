@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test --watch"
+    "test": "node --test",
+    "test:watch": "node --test --watch"
   }
 }

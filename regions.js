@@ -2,10 +2,30 @@ export const regions = {
   "c-major": {
     tonic: "C",
     mode: "major",
+    seventhChords: ["Cmaj7", "Dm7", "Em7", "Fmaj7", "G7", "Am7", "Bø7"],
   },
+
   "a-minor": {
     tonic: "A",
     mode: "minor",
+    seventhChords: [
+      "Am(maj7)",
+      "Am7",
+      "Bø7",
+      "Bm7",
+      "Cmaj7(♯5)",
+      "Cmaj7",
+      "D7",
+      "Dm7",
+      "E7",
+      "Em7",
+      "Fmaj7",
+      "Fø7",
+      "G7",
+      "Gmaj7",
+      "G♯o7",
+      "G♯ø7",
+    ],
   },
 };
 
